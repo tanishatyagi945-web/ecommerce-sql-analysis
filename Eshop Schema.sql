@@ -1,5 +1,5 @@
-CREATE DATABASE Eshop;
-USE Eshop;
+CREATE DATABASE eshop;
+USE eshop;
 CREATE TABLE customers (
     customer_id INT PRIMARY KEY AUTO_INCREMENT,
     name VARCHAR(100),
