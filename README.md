@@ -40,9 +40,9 @@ Joins across multiple tables, aggregate functions (`SUM`, `COUNT`), `GROUP BY`, 
 
 Run these in MySQL, in order:
 
-1. `Eshop-schema.sql`
-2. `Eshop-dataset.sql`
-3. `Eshop-analysis.sql`
+1. `Eshop Schema.sql`
+2. `Eshop dataset.sql`
+3. `Eshop analysis.sql`
 
 ## Data
 
