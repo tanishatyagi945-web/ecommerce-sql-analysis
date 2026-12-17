@@ -7,12 +7,12 @@ Analysis of sales, products and customers for a sample online store selling deve
 ```mermaid
 erDiagram
     customers ||--o{ orders : places
-    orders ||--o{ order\_items : contains
-    products ||--o{ order\_items : "appears in"
+    orders ||--o{ order_items : contains
+    products ||--o{ order_items : "appears in"
     orders ||--o{ payments : "paid by"
 ```
 
-5 tables: `customers`, `products`, `orders`, `order\_items`, `payments`.
+5 tables: `customers`, `products`, `orders`, `order_items`, `payments`.
 Sample size: 20 customers, 20 products, 20 orders.
 
 ## Questions answered
